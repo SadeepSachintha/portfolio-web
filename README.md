@@ -2,7 +2,7 @@
 
 Welcome to my professional portfolio! I am a Systems Engineer and MLOps Architect bridging the gap between high-performance machine learning and scalable, production-grade infrastructure. Actively seeking a PhD position for the Fall 2027 intake to research automated deployment and self-healing data pipelines.
 
-🚀 **[View Live Portfolio](https://sadeepsachintha.github.io/portfolio-web/)**
+🚀 **[View Live Portfolio](https://sadeepsachintha.github.io/portfolio-web/)** &nbsp;|&nbsp; 📑 **[Technical Project Dossier (Problem, Solution, Tech Stack)](PROJECTS.md)**
 
 ## 👤 About Me
 My focus lies at the critical intersection of theoretical machine learning and production-grade deployment. As an **MSc Data Science student at Kingston University** and a graduate of the **University of Colombo School of Computing (UCSC)**, I specialize in architecting the robust infrastructure required to serve and monitor complex models at scale.
