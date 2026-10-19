@@ -12,16 +12,17 @@ Working professionally as a Lead Developer and Systems Engineer, I don't just bu
 I am actively seeking a funded PhD position for the 2027 cycle to further my research in continuous data integration, concept drift telemetry, and scalable AI architectures.
 
 ## 🛠️ Technology Stack
-- **MLOps & DevOps:** Docker, CI/CD (GitHub Actions), Prometheus, Grafana, MLflow, DagsHub, GHCR, Tree-sitter AST, OASIS SARIF, Local LLMs (Ollama / vLLM, Qwen2.5-Coder)
+- **MLOps & DevOps:** Kubernetes (Amazon EKS), Terraform, Triton Inference Server, KEDA, ArgoCD, Flagger, Kyverno, Chaos Mesh, Helm, Docker, CI/CD (GitHub Actions), Prometheus, Grafana, MLflow, DagsHub, GHCR, Tree-sitter AST, OASIS SARIF, Local LLMs (Ollama / vLLM, Qwen2.5-Coder)
 - **Natural Language Processing:** Transformers, Hugging Face, Native Sinhala NLP
 - **Mobile Development:** Flutter, Dart
 - **Data Science:** Python, LightGBM, XGBoost, LSTM, Random Forest, Scikit-learn, Pandas, Optuna
-- **Data Engineering:** Apache Kafka, Apache Spark, Apache Airflow, MinIO (S3), Star Schema Modeling
+- **Data Engineering:** Strimzi Kafka Operator, Apache Kafka, Apache Spark, Apache Airflow, MinIO (S3), Star Schema Modeling
 - **Frontend, Backend & Web:** React 19, TypeScript, Tailwind CSS, PHP (Laravel 12), FastAPI, Flask, SQL (PostgreSQL, TimescaleDB, MySQL, SQLite WAL), WebSockets (Socket.io & Reverb), MongoDB, Redis, NativePHP & Electron, TradingView Lightweight Charts
 - **Cloud & Infrastructure:** AWS (Certified Cloud Practitioner), Linux (Bash), Tailscale
 - **Frameworks:** ITIL / ITSM (Service Desk Operations)
 
 ## 📂 Featured Projects
+- **[KubeScale AI (Enterprise Cloud-Native ML Serving & Distributed Streaming Platform)](https://github.com/SadeepSachintha/KubeScale-AI):** Cloud-native ML inference and streaming platform provisioned on Amazon EKS using Terraform. Features NVIDIA Triton Inference Server with dynamic ONNX batching (sub-15ms P99 latency), Strimzi Kafka 3-broker StatefulSets with zero-message-loss ISR guarantees, KEDA event-driven autoscaling based on Kafka consumer lag, ArgoCD GitOps continuous delivery, Flagger automated canary rollbacks with Prometheus metric gating, Kyverno zero-trust policies, and Chaos Mesh fault-injection resilience suites.
 - **[Automated Commodity Price Forecasting](https://github.com/SadeepSachintha/mlo-pipeline-cbsl):** End-to-end MLOps pipeline for Sri Lankan retail markets. Features automated ingestion from CBSL, drift monitoring (KS-test), comparative baseline model evaluation, MLflow run logging, interactive visual analytics via Streamlit and Power BI dashboards, and 7-day recursive forecasting.
 - **[BioVision AI (Crop Disease Intelligence & Yield Optimizer)](https://github.com/SadeepSachintha/BioVision-AI):** An enterprise-grade agricultural edge intelligence system engineered by SS Labz. Delivers sub-30ms crop disease diagnosis, Grad-CAM visual thermodynamic explainability heatmaps, ONNX Runtime graph optimization, DVC data versioning, MLflow experiment tracking, automated yield loss risk calculations, and integrated IPM agronomic advisory guidance.
 - **[Nexus Stream (Real-Time Financial Fraud Detection Engine)](https://github.com/SadeepSachintha/Nexus-Stream):** An enterprise-grade event-driven financial fraud detection platform engineered by SS Labz. Combines high-throughput Redpanda/Kafka stream ingestion, stateful sliding-window feature enrichment via Apache Flink, sub-15ms FastAPI + XGBoost anomaly scoring, DuckDB columnar in-memory OLAP analytics, Grafana instant alert dispatching, and a live Streamlit dispute triage portal.
