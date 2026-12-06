@@ -165,6 +165,34 @@ model.fit(X_train, y_train)
             </div>
 
             <div class="project-grid">
+                <!-- Project: BourseIQ -->
+                <div class="project-card glass-card reveal up" data-category="mlops dataops web">
+                    <img src="assets/project_bourseiq.png" alt="BourseIQ CSE Quantitative Market Intelligence Terminal" class="project-img">
+                    <div class="project-info">
+                        <h3>BourseIQ — CSE Quantitative Market Intelligence Terminal</h3>
+                        <p>Flagship quantitative analytics and walk-forward ML screening platform by SS Labz covering all ~288 listed companies on the Colombo Stock Exchange (CSE) at $0/month operational cost via a decoupled serverless batch + static-edge pipeline. Daily GitHub Actions pipelines ingest CSE feeds and 1-year OHLCV history into DuckDB/Parquet, execute dbt-core models with enforced YAML contracts and Kolmogorov-Smirnov (KS) drift surveillance, and export precomputed JSON snapshots to Cloudflare Pages. Features purged expanding-window isotonic-calibrated LightGBM classifiers, 1,000-path GBM Monte Carlo cones with FULL_QUANT vs. QUOTE_ONLY liquidity safeguards, fee- and tax-aware Dividend Capture (15% WHT, 2.24% round-trip CSE fees), Markowitz/CAPM Portfolio Optimizer, Walk-Forward Backtester, ASPI Regime &amp; Sri Lanka Fear Index gauges, Net Foreign Flow, ±5d CAR Corporate Disclosure Event Studies, 1-click PDF research tear-sheets, PWA offline support, automated Telegram briefs, and a BourseIQ MCP server.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>DuckDB</span>
+                            <span>dbt-core</span>
+                            <span>LightGBM</span>
+                            <span>SciPy</span>
+                            <span>React 19</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                            <span>TradingView Lightweight Charts</span>
+                            <span>GitHub Actions</span>
+                            <span>Cloudflare Pages</span>
+                            <span>MCP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/SadeepSachintha/BourseIQ" target="_blank"
+                                class="btn-small"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://bourseiq.pages.dev" target="_blank"
+                                class="btn-small"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
                 <!-- Project: KubeScale AI -->
                 <div class="project-card glass-card reveal up" data-category="mlops dataops web">
                     <img src="assets/kubescale_ai.png" alt="KubeScale AI Kubernetes ML Platform" class="project-img">

@@ -3,16 +3,16 @@
 **Author:** Sadeep Sachintha — Systems Engineer & MLOps Architect  
 **Live Portfolio:** [sadeepsachintha.github.io/portfolio-web](https://sadeepsachintha.github.io/portfolio-web/)  
 **GitHub Profile:** [@SadeepSachintha](https://github.com/SadeepSachintha)  
-**Total Projects Cataloged:** 41 Production-Grade Systems  
+**Total Projects Cataloged:** 42 Production-Grade Systems  
 
 > [!NOTE]
-> This technical dossier provides an exhaustive architecture breakdown of all 41 projects in Sadeep Sachintha's portfolio. Each entry details the real-world **Problem Statement**, the **Architectural Solution & Core Algorithms**, and the **Production Tech Stack**.
+> This technical dossier provides an exhaustive architecture breakdown of all 42 projects in Sadeep Sachintha's portfolio. Each entry details the real-world **Problem Statement**, the **Architectural Solution & Core Algorithms**, and the **Production Tech Stack**.
 
 ---
 
 ## 📑 Table of Contents
 - [MLOps & AI Systems (10 Systems)](#mlops-ai-systems)
-- [Streaming & Financial Systems (8 Systems)](#streaming-financial-systems)
+- [Streaming & Financial Systems (9 Systems)](#streaming-financial-systems)
 - [Cybersecurity, Telemetry & Developer Tools (4 Systems)](#cybersecurity-telemetry-developer-tools)
 - [Logistics & Enterprise Systems (7 Systems)](#logistics-enterprise-systems)
 - [Real-Time Trackers & Automation Bots (5 Systems)](#real-time-trackers-automation-bots)
@@ -24,53 +24,54 @@
 
 | # | Project Name | Domain Vertical | Primary Technologies | Core Engineering Focus |
 |---|---|---|---|---|
-| 01 | [KubeScale AI — Cloud-Native ML Serving & Distributed Streaming Platform](https://github.com/SadeepSachintha/KubeScale-AI) | MLOps & AI Systems | Amazon EKS, Terraform, NVIDIA Triton, Strimzi Kafka | Re-architected the stack into an enterprise-grade cloud-native ML serving and streaming platform pro... |
-| 02 | [Vanguard Lakehouse — Enterprise Open Data Lakehouse](https://github.com/SadeepSachintha/Vanguard-Lakehouse) | MLOps & AI Systems | Apache Iceberg, Project Nessie, dbt-core, DuckDB | Architected an enterprise-grade open data lakehouse adopting the Medallion architecture (Bronze/Silv... |
-| 03 | [Automated Commodity Price Forecasting](https://github.com/SadeepSachintha/mlo-pipeline-cbsl) | MLOps & AI Systems | Python, FastAPI, MLflow, Streamlit | Architected an end-to-end automated MLOps pipeline ingesting daily commodity data from the Central B... |
-| 04 | [BioVision AI — Crop Disease Intelligence & Yield Optimizer](https://github.com/SadeepSachintha/BioVision-AI) | MLOps & AI Systems | PyTorch, ONNX Runtime, Grad-CAM, FastAPI | Engineered an edge-ready agricultural computer vision intelligence system delivering sub-30ms crop d... |
-| 05 | [Nexus Stream — Real-Time Financial Fraud Detection Engine](https://github.com/SadeepSachintha/Nexus-Stream) | Streaming & Financial Systems | Redpanda / Apache Kafka, Apache Flink, FastAPI, XGBoost | Engineered an enterprise event-driven streaming platform for real-time fraud scoring. Implemented Re... |
-| 06 | [Delta Trade — High-Frequency Crypto Arbitrage Engine](https://github.com/SadeepSachintha/Delta-Trade) | Streaming & Financial Systems | Python 3.12+, FastAPI, WebSockets, Bellman-Ford Graph Solver | Developed a low-latency algorithmic crypto arbitrage and market surveillance engine. Reconstructs mi... |
-| 07 | [BGP-Shield — Cyber Threat Intelligence & BGP Sentinel](https://github.com/SadeepSachintha/BGP-Shield) | Cybersecurity, Telemetry & Developer Tools | Python 3.14, Laravel 12, React 19, DuckDB | Built an infrastructure-grade network observability and active threat defense sentinel. Ingests raw... |
-| 08 | [AuditCortex — Autonomous Agentic Code Reviewer & PR Security Auditor](https://github.com/SadeepSachintha/AuditCortex) | Cybersecurity, Telemetry & Developer Tools | Laravel 12, PHP 8.2+, Python 3.14, FastAPI | Architected an autonomous developer tools SaaS executing a 6-pass multi-agent review loop. Uses Tree... |
-| 09 | [GridFlow — Smart Grid & Renewable Energy Yield Forecaster](https://github.com/SadeepSachintha/Grid-Flow) | Cybersecurity, Telemetry & Developer Tools | Python 3.14, FastAPI, LightGBM, HiGHS Linear Solver | Engineered an industrial SCADA digital twin microgrid optimization platform for a hybrid renewable p... |
-| 10 | [DocuTrace AI — Multilingual Enterprise RAG Assistant](https://github.com/SadeepSachintha/DocuTrace-AI) | MLOps & AI Systems | Python, FastAPI, PostgreSQL (pgvector & GIN), OpenAI API | Developed a decoupled, production-optimized Retrieval-Augmented Generation (RAG) assistant. Integrat... |
-| 11 | [Courier Radar — Live Fleet & Delivery Tracker](https://github.com/SadeepSachintha/Courier-Radar) | Logistics & Enterprise Systems | Apache Kafka, Apache Spark, PostgreSQL (PostGIS), Redis | Engineered a high-throughput spatial fleet tracking architecture. Ingests raw GPS telemetry via Apac... |
-| 12 | [FinancePulse — Automated Financial Intelligence Platform](https://github.com/SadeepSachintha/Finance-Pulse) | Streaming & Financial Systems | React 18, Vite, Tailwind CSS, PHP (Laravel) | Architected an automated financial intelligence SaaS platform. Automates invoice ingestion via Paddl... |
-| 13 | [ThermalPulse — Smart Cold Chain & IoT Sensor Telemetry Engine](https://github.com/SadeepSachintha/Thermal-Pulse) | Cybersecurity, Telemetry & Developer Tools | Apache Kafka, TimescaleDB, EMQX (MQTT), Faust (Python) | Engineered a biopharma IoT cold chain monitoring engine. Ingests high-frequency sensor readings via... |
-| 14 | [Aura MCMS — Standalone Turnkey Clinical & EMR Solution](https://github.com/SadeepSachintha/Medical-Center-Management-System) | Logistics & Enterprise Systems | React 19, TypeScript, Tailwind CSS, Node.js | Built a standalone turnkey clinical management and EMR system designed for 100% offline-ready operat... |
-| 15 | [Guest Pulse — Localized AI Reputation Hub](https://github.com/SadeepSachintha/Guest-Pulse) | Consumer, Web & Mobile Platforms | Vue 3, Laravel 12, FastAPI, Python | Developed a localized reputation intelligence platform. Aggregates guest reviews and processes them... |
-| 16 | [StockSense AI — Predictive Demand Forecasting & Inventory SaaS](https://github.com/SadeepSachintha/StockSense-AI) | Logistics & Enterprise Systems | Laravel 12, Vue 3, FastAPI, Python | Built a multi-tenant predictive inventory SaaS. Features a partitioned TimescaleDB hypertable storag... |
-| 17 | [Sync Retail — "Air-Gap Friendly" Offline-First POS & Cloud Sync](https://github.com/SadeepSachintha/Sync-Retail) | Logistics & Enterprise Systems | Node.js, Express.js, SQLite (AES-256-CBC), PostgreSQL (Neon) | Architected an air-gap friendly offline-first POS and cloud aggregation system. Deployed local regis... |
-| 18 | [EasyQ — Multi-Tenant Real-Time Queue & Booking SaaS](https://github.com/SadeepSachintha/EasyQ) | Logistics & Enterprise Systems | Laravel 12, Stancl/Tenancy, Inertia.js, Vue 3 | Designed a multi-tenant real-time queue orchestration and appointment booking SaaS. Features strict... |
-| 19 | [Institute Management System (IMS)](https://github.com/SadeepSachintha/Institute-Management-System) | Logistics & Enterprise Systems | Laravel 12, React, Inertia.js, Keycloak SSO | Created an enterprise cloud platform and native desktop administrative terminal (NativePHP & Electro... |
-| 20 | [Sinhala Sentiment Analysis API](https://github.com/SadeepSachintha/NLP-Model-Deployment) | MLOps & AI Systems | Python, Transformers (Hugging Face), PyTorch, FastAPI | Trained, fine-tuned, and deployed a transformer-based NLP model specifically optimized for Sinhala t... |
-| 21 | [Ceylon Gold Rate — Live Price Tracker](https://github.com/SadeepSachintha/Ceylon-Gold-Rate) | Real-Time Trackers & Automation Bots | PHP, Vanilla JavaScript, Vanilla CSS, Chart.js | Built a lightweight, high-availability web tracking application. Built a server-side cURL web-scrapi... |
-| 22 | [FlyRates — Telegram Exchange Rate Bot](https://github.com/SadeepSachintha/FlyRates) | Real-Time Trackers & Automation Bots | Python, FastAPI, Aiogram 3.x (Telegram Bot API), Chart.js | Built a 100% key-less, resilient foreign exchange intelligence bot and companion dashboard. Employs... |
-| 23 | [CSE Investment Advisor](https://github.com/SadeepSachintha/CSE-Investment-Advisor) | Streaming & Financial Systems | HTML5, Vanilla CSS, Vanilla JavaScript, Chart.js | Built a client-side Single Page Application (SPA) offering simulated portfolio tracking with sector... |
-| 24 | [ML System Observability](https://github.com/SadeepSachintha/Monitoring-Observability-for-ML-Systems) | MLOps & AI Systems | Python, FastAPI, Prometheus, Grafana | Engineered a production-grade ML observability and telemetry pipeline. Exposes Prometheus operationa... |
-| 25 | [Automated ML Deployment System](https://github.com/SadeepSachintha/Automated-ML-Deployment-System) | MLOps & AI Systems | Python, FastAPI, Docker, Hugging Face Spaces | Built an automated MLOps CI/CD deployment pipeline. Automates dataset validation, model training, ar... |
-| 26 | [Real-Time Analytics System for SL Market](https://github.com/SadeepSachintha/Real-Time-Analytics-System) | Streaming & Financial Systems | Apache Kafka, Apache Spark Streaming, PostgreSQL, Grafana | Implemented a high-performance streaming analytics pipeline. Utilizes Apache Kafka for distributed s... |
-| 27 | [Sri Lankan Open Data ETL (DataOps)](https://github.com/SadeepSachintha/SL-Open-Data-Pipeline) | Real-Time Trackers & Automation Bots | Apache Airflow, MinIO (S3), PostgreSQL, MongoDB | Designed an enterprise DataOps Lakehouse architecture following the Medallion pattern (Bronze raw, S... |
-| 28 | [CSE-Predictor 1.0](https://github.com/SadeepSachintha/CSE-Predictor-1.0) | Streaming & Financial Systems | Laravel 12, FastAPI, Python, Scikit-Learn | Developed a hybrid stock market prediction engine. Combines a Long Short-Term Memory (LSTM) recurren... |
-| 29 | [Real-Time Dividend Tracker](https://github.com/SadeepSachintha/Dividend-Tracker) | Streaming & Financial Systems | Laravel 12, Python, BeautifulSoup, Redis | Engineered an automated producer-consumer scraping and alerting system. Periodically scrapes officia... |
-| 30 | [HMS 2.0 — Hotel Management System](https://github.com/SadeepSachintha/HMS) | Logistics & Enterprise Systems | Laravel 12, MySQL, Pusher (WebSockets), Redis | Built an enterprise hotel management platform. Implements atomic real-time room reservation locks us... |
-| 31 | [Crypto Data Engineering Pipeline](https://github.com/SadeepSachintha/crypto-etl-project) | Streaming & Financial Systems | Python, PostgreSQL, SQL, ETL Scripts | Built an automated ETL pipeline extracting market feeds from CoinGecko API. Flattens, cleans, and no... |
-| 32 | [SL Government Exam Tracker Bot](https://github.com/SadeepSachintha/Government-Exam-Tracker) | Real-Time Trackers & Automation Bots | Python, Flask, SQLite, Telegram Bot API | Built an automated web scraping daemon and Telegram notification bot. Regularly polls official gover... |
-| 33 | [BIT Announcement Tracker](https://github.com/SadeepSachintha/BIT-Announcement-Tracker) | Real-Time Trackers & Automation Bots | Python, Flask, BeautifulSoup, SQLite | Designed a multi-source web scraping aggregation bot. Ingests announcement feeds from the BIT VLE an... |
-| 34 | [Antigravity Agentic Studio](https://github.com/SadeepSachintha/antigravity-agentic-studio) | MLOps & AI Systems | Python, FastAPI, Google Antigravity SDK, Gemini AI API | Created a cooperative multi-agent workspace utilizing the Google Antigravity SDK and Gemini multimod... |
-| 35 | [Proactive System Sentinel](https://github.com/SadeepSachintha/Proactive-System-Sentinel) | MLOps & AI Systems | Python, Google Antigravity SDK, Gemini AI API, SQLite | Engineered a lightweight system automation daemon that monitors real-time CPU, RAM, and disk utiliza... |
-| 36 | [Salon Colombia Pvt Ltd](https://github.com/SadeepSachintha/Salon-Colombia) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, Leaflet.js | Engineered a client-side web platform themed in luxury gold and charcoal. Employs LocalStorage for r... |
-| 37 | [Zeylan — Premium DTF T-Shirt Customizer](https://github.com/SadeepSachintha/Zeylan) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, HTML5 Canvas API | Built an interactive web application for Direct to Film (DTF) apparel printing. Features a live HTML... |
-| 38 | [LankaTransit Hub — Sri Lankan Train & Bus Schedules](https://github.com/SadeepSachintha/Sri-Lankan-Transportation-Hub) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, Supabase (PostgreSQL & RLS) | Engineered a comprehensive, high-performance transit portal and dashboard. Integrates Supabase with... |
-| 39 | [SS Labz — Custom Software & Web Agency](https://github.com/SadeepSachintha/SS-Labz) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, vCard API | Designed and developed the flagship agency website for SS Labz. Built with a sleek cyberpunk dark ae... |
-| 40 | [Ceylon Tourism (Web & Native Mobile App)](https://github.com/SadeepSachintha/Ceylon-Tourism) | Consumer, Web & Mobile Platforms | Flutter, Dart, HTML5, Vanilla CSS | Developed a travel platform featuring a responsive web application and companion Native Mobile App (... |
-| 41 | [AuraHR — SaaS Portal, PWA & Native Mobile App](https://github.com/SadeepSachintha/AuraHR) | Consumer, Web & Mobile Platforms | Flutter, Dart, Progressive Web App (PWA), Supabase | Architected a multi-tenant SaaS HR portal featuring a Progressive Web App (PWA) with service worker... |
+| 01 | [BourseIQ — CSE Quantitative Market Intelligence Terminal](https://github.com/SadeepSachintha/BourseIQ) | Streaming & Financial Systems | Python, DuckDB, dbt-core, LightGBM | Architected a $0/month serverless batch + static-edge quantitative intelligence platform covering ~288... |
+| 02 | [KubeScale AI — Cloud-Native ML Serving & Distributed Streaming Platform](https://github.com/SadeepSachintha/KubeScale-AI) | MLOps & AI Systems | Amazon EKS, Terraform, NVIDIA Triton, Strimzi Kafka | Re-architected the stack into an enterprise-grade cloud-native ML serving and streaming platform pro... |
+| 03 | [Vanguard Lakehouse — Enterprise Open Data Lakehouse](https://github.com/SadeepSachintha/Vanguard-Lakehouse) | MLOps & AI Systems | Apache Iceberg, Project Nessie, dbt-core, DuckDB | Architected an enterprise-grade open data lakehouse adopting the Medallion architecture (Bronze/Silv... |
+| 04 | [Automated Commodity Price Forecasting](https://github.com/SadeepSachintha/mlo-pipeline-cbsl) | MLOps & AI Systems | Python, FastAPI, MLflow, Streamlit | Architected an end-to-end automated MLOps pipeline ingesting daily commodity data from the Central B... |
+| 05 | [BioVision AI — Crop Disease Intelligence & Yield Optimizer](https://github.com/SadeepSachintha/BioVision-AI) | MLOps & AI Systems | PyTorch, ONNX Runtime, Grad-CAM, FastAPI | Engineered an edge-ready agricultural computer vision intelligence system delivering sub-30ms crop d... |
+| 06 | [Nexus Stream — Real-Time Financial Fraud Detection Engine](https://github.com/SadeepSachintha/Nexus-Stream) | Streaming & Financial Systems | Redpanda / Apache Kafka, Apache Flink, FastAPI, XGBoost | Engineered an enterprise event-driven streaming platform for real-time fraud scoring. Implemented Re... |
+| 07 | [Delta Trade — High-Frequency Crypto Arbitrage Engine](https://github.com/SadeepSachintha/Delta-Trade) | Streaming & Financial Systems | Python 3.12+, FastAPI, WebSockets, Bellman-Ford Graph Solver | Developed a low-latency algorithmic crypto arbitrage and market surveillance engine. Reconstructs mi... |
+| 08 | [BGP-Shield — Cyber Threat Intelligence & BGP Sentinel](https://github.com/SadeepSachintha/BGP-Shield) | Cybersecurity, Telemetry & Developer Tools | Python 3.14, Laravel 12, React 19, DuckDB | Built an infrastructure-grade network observability and active threat defense sentinel. Ingests raw... |
+| 09 | [AuditCortex — Autonomous Agentic Code Reviewer & PR Security Auditor](https://github.com/SadeepSachintha/AuditCortex) | Cybersecurity, Telemetry & Developer Tools | Laravel 12, PHP 8.2+, Python 3.14, FastAPI | Architected an autonomous developer tools SaaS executing a 6-pass multi-agent review loop. Uses Tree... |
+| 10 | [GridFlow — Smart Grid & Renewable Energy Yield Forecaster](https://github.com/SadeepSachintha/Grid-Flow) | Cybersecurity, Telemetry & Developer Tools | Python 3.14, FastAPI, LightGBM, HiGHS Linear Solver | Engineered an industrial SCADA digital twin microgrid optimization platform for a hybrid renewable p... |
+| 11 | [DocuTrace AI — Multilingual Enterprise RAG Assistant](https://github.com/SadeepSachintha/DocuTrace-AI) | MLOps & AI Systems | Python, FastAPI, PostgreSQL (pgvector & GIN), OpenAI API | Developed a decoupled, production-optimized Retrieval-Augmented Generation (RAG) assistant. Integrat... |
+| 12 | [Courier Radar — Live Fleet & Delivery Tracker](https://github.com/SadeepSachintha/Courier-Radar) | Logistics & Enterprise Systems | Apache Kafka, Apache Spark, PostgreSQL (PostGIS), Redis | Engineered a high-throughput spatial fleet tracking architecture. Ingests raw GPS telemetry via Apac... |
+| 13 | [FinancePulse — Automated Financial Intelligence Platform](https://github.com/SadeepSachintha/Finance-Pulse) | Streaming & Financial Systems | React 18, Vite, Tailwind CSS, PHP (Laravel) | Architected an automated financial intelligence SaaS platform. Automates invoice ingestion via Paddl... |
+| 14 | [ThermalPulse — Smart Cold Chain & IoT Sensor Telemetry Engine](https://github.com/SadeepSachintha/Thermal-Pulse) | Cybersecurity, Telemetry & Developer Tools | Apache Kafka, TimescaleDB, EMQX (MQTT), Faust (Python) | Engineered a biopharma IoT cold chain monitoring engine. Ingests high-frequency sensor readings via... |
+| 15 | [Aura MCMS — Standalone Turnkey Clinical & EMR Solution](https://github.com/SadeepSachintha/Medical-Center-Management-System) | Logistics & Enterprise Systems | React 19, TypeScript, Tailwind CSS, Node.js | Built a standalone turnkey clinical management and EMR system designed for 100% offline-ready operat... |
+| 16 | [Guest Pulse — Localized AI Reputation Hub](https://github.com/SadeepSachintha/Guest-Pulse) | Consumer, Web & Mobile Platforms | Vue 3, Laravel 12, FastAPI, Python | Developed a localized reputation intelligence platform. Aggregates guest reviews and processes them... |
+| 17 | [StockSense AI — Predictive Demand Forecasting & Inventory SaaS](https://github.com/SadeepSachintha/StockSense-AI) | Logistics & Enterprise Systems | Laravel 12, Vue 3, FastAPI, Python | Built a multi-tenant predictive inventory SaaS. Features a partitioned TimescaleDB hypertable storag... |
+| 18 | [Sync Retail — "Air-Gap Friendly" Offline-First POS & Cloud Sync](https://github.com/SadeepSachintha/Sync-Retail) | Logistics & Enterprise Systems | Node.js, Express.js, SQLite (AES-256-CBC), PostgreSQL (Neon) | Architected an air-gap friendly offline-first POS and cloud aggregation system. Deployed local regis... |
+| 19 | [EasyQ — Multi-Tenant Real-Time Queue & Booking SaaS](https://github.com/SadeepSachintha/EasyQ) | Logistics & Enterprise Systems | Laravel 12, Stancl/Tenancy, Inertia.js, Vue 3 | Designed a multi-tenant real-time queue orchestration and appointment booking SaaS. Features strict... |
+| 20 | [Institute Management System (IMS)](https://github.com/SadeepSachintha/Institute-Management-System) | Logistics & Enterprise Systems | Laravel 12, React, Inertia.js, Keycloak SSO | Created an enterprise cloud platform and native desktop administrative terminal (NativePHP & Electro... |
+| 21 | [Sinhala Sentiment Analysis API](https://github.com/SadeepSachintha/NLP-Model-Deployment) | MLOps & AI Systems | Python, Transformers (Hugging Face), PyTorch, FastAPI | Trained, fine-tuned, and deployed a transformer-based NLP model specifically optimized for Sinhala t... |
+| 22 | [Ceylon Gold Rate — Live Price Tracker](https://github.com/SadeepSachintha/Ceylon-Gold-Rate) | Real-Time Trackers & Automation Bots | PHP, Vanilla JavaScript, Vanilla CSS, Chart.js | Built a lightweight, high-availability web tracking application. Built a server-side cURL web-scrapi... |
+| 23 | [FlyRates — Telegram Exchange Rate Bot](https://github.com/SadeepSachintha/FlyRates) | Real-Time Trackers & Automation Bots | Python, FastAPI, Aiogram 3.x (Telegram Bot API), Chart.js | Built a 100% key-less, resilient foreign exchange intelligence bot and companion dashboard. Employs... |
+| 24 | [CSE Investment Advisor](https://github.com/SadeepSachintha/CSE-Investment-Advisor) | Streaming & Financial Systems | HTML5, Vanilla CSS, Vanilla JavaScript, Chart.js | Built a client-side Single Page Application (SPA) offering simulated portfolio tracking with sector... |
+| 25 | [ML System Observability](https://github.com/SadeepSachintha/Monitoring-Observability-for-ML-Systems) | MLOps & AI Systems | Python, FastAPI, Prometheus, Grafana | Engineered a production-grade ML observability and telemetry pipeline. Exposes Prometheus operationa... |
+| 26 | [Automated ML Deployment System](https://github.com/SadeepSachintha/Automated-ML-Deployment-System) | MLOps & AI Systems | Python, FastAPI, Docker, Hugging Face Spaces | Built an automated MLOps CI/CD deployment pipeline. Automates dataset validation, model training, ar... |
+| 27 | [Real-Time Analytics System for SL Market](https://github.com/SadeepSachintha/Real-Time-Analytics-System) | Streaming & Financial Systems | Apache Kafka, Apache Spark Streaming, PostgreSQL, Grafana | Implemented a high-performance streaming analytics pipeline. Utilizes Apache Kafka for distributed s... |
+| 28 | [Sri Lankan Open Data ETL (DataOps)](https://github.com/SadeepSachintha/SL-Open-Data-Pipeline) | Real-Time Trackers & Automation Bots | Apache Airflow, MinIO (S3), PostgreSQL, MongoDB | Designed an enterprise DataOps Lakehouse architecture following the Medallion pattern (Bronze raw, S... |
+| 29 | [CSE-Predictor 1.0](https://github.com/SadeepSachintha/CSE-Predictor-1.0) | Streaming & Financial Systems | Laravel 12, FastAPI, Python, Scikit-Learn | Developed a hybrid stock market prediction engine. Combines a Long Short-Term Memory (LSTM) recurren... |
+| 30 | [Real-Time Dividend Tracker](https://github.com/SadeepSachintha/Dividend-Tracker) | Streaming & Financial Systems | Laravel 12, Python, BeautifulSoup, Redis | Engineered an automated producer-consumer scraping and alerting system. Periodically scrapes officia... |
+| 31 | [HMS 2.0 — Hotel Management System](https://github.com/SadeepSachintha/HMS) | Logistics & Enterprise Systems | Laravel 12, MySQL, Pusher (WebSockets), Redis | Built an enterprise hotel management platform. Implements atomic real-time room reservation locks us... |
+| 32 | [Crypto Data Engineering Pipeline](https://github.com/SadeepSachintha/crypto-etl-project) | Streaming & Financial Systems | Python, PostgreSQL, SQL, ETL Scripts | Built an automated ETL pipeline extracting market feeds from CoinGecko API. Flattens, cleans, and no... |
+| 33 | [SL Government Exam Tracker Bot](https://github.com/SadeepSachintha/Government-Exam-Tracker) | Real-Time Trackers & Automation Bots | Python, Flask, SQLite, Telegram Bot API | Built an automated web scraping daemon and Telegram notification bot. Regularly polls official gover... |
+| 34 | [BIT Announcement Tracker](https://github.com/SadeepSachintha/BIT-Announcement-Tracker) | Real-Time Trackers & Automation Bots | Python, Flask, BeautifulSoup, SQLite | Designed a multi-source web scraping aggregation bot. Ingests announcement feeds from the BIT VLE an... |
+| 35 | [Antigravity Agentic Studio](https://github.com/SadeepSachintha/antigravity-agentic-studio) | MLOps & AI Systems | Python, FastAPI, Google Antigravity SDK, Gemini AI API | Created a cooperative multi-agent workspace utilizing the Google Antigravity SDK and Gemini multimod... |
+| 36 | [Proactive System Sentinel](https://github.com/SadeepSachintha/Proactive-System-Sentinel) | MLOps & AI Systems | Python, Google Antigravity SDK, Gemini AI API, SQLite | Engineered a lightweight system automation daemon that monitors real-time CPU, RAM, and disk utiliza... |
+| 37 | [Salon Colombia Pvt Ltd](https://github.com/SadeepSachintha/Salon-Colombia) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, Leaflet.js | Engineered a client-side web platform themed in luxury gold and charcoal. Employs LocalStorage for r... |
+| 38 | [Zeylan — Premium DTF T-Shirt Customizer](https://github.com/SadeepSachintha/Zeylan) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, HTML5 Canvas API | Built an interactive web application for Direct to Film (DTF) apparel printing. Features a live HTML... |
+| 39 | [LankaTransit Hub — Sri Lankan Train & Bus Schedules](https://github.com/SadeepSachintha/Sri-Lankan-Transportation-Hub) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, Supabase (PostgreSQL & RLS) | Engineered a comprehensive, high-performance transit portal and dashboard. Integrates Supabase with... |
+| 40 | [SS Labz — Custom Software & Web Agency](https://github.com/SadeepSachintha/SS-Labz) | Consumer, Web & Mobile Platforms | HTML5, Vanilla CSS, Vanilla JavaScript, vCard API | Designed and developed the flagship agency website for SS Labz. Built with a sleek cyberpunk dark ae... |
+| 41 | [Ceylon Tourism (Web & Native Mobile App)](https://github.com/SadeepSachintha/Ceylon-Tourism) | Consumer, Web & Mobile Platforms | Flutter, Dart, HTML5, Vanilla CSS | Developed a travel platform featuring a responsive web application and companion Native Mobile App (... |
+| 42 | [AuraHR — SaaS Portal, PWA & Native Mobile App](https://github.com/SadeepSachintha/AuraHR) | Consumer, Web & Mobile Platforms | Flutter, Dart, Progressive Web App (PWA), Supabase | Architected a multi-tenant SaaS HR portal featuring a Progressive Web App (PWA) with service worker... |
 
 ---
 
 ## 📁 MLOps & AI Systems
 
-### 01. [KubeScale AI — Cloud-Native ML Serving & Distributed Streaming Platform](https://github.com/SadeepSachintha/KubeScale-AI)
+### 02. [KubeScale AI — Cloud-Native ML Serving & Distributed Streaming Platform](https://github.com/SadeepSachintha/KubeScale-AI)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/KubeScale-AI](https://github.com/SadeepSachintha/KubeScale-AI)
 
@@ -85,7 +86,7 @@ Re-architected the stack into an enterprise-grade cloud-native ML serving and st
 
 ---
 
-### 02. [Vanguard Lakehouse — Enterprise Open Data Lakehouse](https://github.com/SadeepSachintha/Vanguard-Lakehouse)
+### 03. [Vanguard Lakehouse — Enterprise Open Data Lakehouse](https://github.com/SadeepSachintha/Vanguard-Lakehouse)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Vanguard-Lakehouse](https://github.com/SadeepSachintha/Vanguard-Lakehouse)
 
@@ -100,7 +101,7 @@ Architected an enterprise-grade open data lakehouse adopting the Medallion archi
 
 ---
 
-### 03. [Automated Commodity Price Forecasting](https://github.com/SadeepSachintha/mlo-pipeline-cbsl)
+### 04. [Automated Commodity Price Forecasting](https://github.com/SadeepSachintha/mlo-pipeline-cbsl)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/mlo-pipeline-cbsl](https://github.com/SadeepSachintha/mlo-pipeline-cbsl)
 
@@ -115,7 +116,7 @@ Architected an end-to-end automated MLOps pipeline ingesting daily commodity dat
 
 ---
 
-### 04. [BioVision AI — Crop Disease Intelligence & Yield Optimizer](https://github.com/SadeepSachintha/BioVision-AI)
+### 05. [BioVision AI — Crop Disease Intelligence & Yield Optimizer](https://github.com/SadeepSachintha/BioVision-AI)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/BioVision-AI](https://github.com/SadeepSachintha/BioVision-AI)
 
@@ -130,7 +131,7 @@ Engineered an edge-ready agricultural computer vision intelligence system delive
 
 ---
 
-### 10. [DocuTrace AI — Multilingual Enterprise RAG Assistant](https://github.com/SadeepSachintha/DocuTrace-AI)
+### 11. [DocuTrace AI — Multilingual Enterprise RAG Assistant](https://github.com/SadeepSachintha/DocuTrace-AI)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/DocuTrace-AI](https://github.com/SadeepSachintha/DocuTrace-AI)
 
@@ -145,7 +146,7 @@ Developed a decoupled, production-optimized Retrieval-Augmented Generation (RAG)
 
 ---
 
-### 20. [Sinhala Sentiment Analysis API](https://github.com/SadeepSachintha/NLP-Model-Deployment)
+### 21. [Sinhala Sentiment Analysis API](https://github.com/SadeepSachintha/NLP-Model-Deployment)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/NLP-Model-Deployment](https://github.com/SadeepSachintha/NLP-Model-Deployment)
 
@@ -160,7 +161,7 @@ Trained, fine-tuned, and deployed a transformer-based NLP model specifically opt
 
 ---
 
-### 24. [ML System Observability](https://github.com/SadeepSachintha/Monitoring-Observability-for-ML-Systems)
+### 25. [ML System Observability](https://github.com/SadeepSachintha/Monitoring-Observability-for-ML-Systems)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Monitoring-Observability-for-ML-Systems](https://github.com/SadeepSachintha/Monitoring-Observability-for-ML-Systems)
 
@@ -175,7 +176,7 @@ Engineered a production-grade ML observability and telemetry pipeline. Exposes P
 
 ---
 
-### 25. [Automated ML Deployment System](https://github.com/SadeepSachintha/Automated-ML-Deployment-System)
+### 26. [Automated ML Deployment System](https://github.com/SadeepSachintha/Automated-ML-Deployment-System)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Automated-ML-Deployment-System](https://github.com/SadeepSachintha/Automated-ML-Deployment-System)
 
@@ -190,7 +191,7 @@ Built an automated MLOps CI/CD deployment pipeline. Automates dataset validation
 
 ---
 
-### 34. [Antigravity Agentic Studio](https://github.com/SadeepSachintha/antigravity-agentic-studio)
+### 35. [Antigravity Agentic Studio](https://github.com/SadeepSachintha/antigravity-agentic-studio)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/antigravity-agentic-studio](https://github.com/SadeepSachintha/antigravity-agentic-studio)
 
@@ -205,7 +206,7 @@ Created a cooperative multi-agent workspace utilizing the Google Antigravity SDK
 
 ---
 
-### 35. [Proactive System Sentinel](https://github.com/SadeepSachintha/Proactive-System-Sentinel)
+### 36. [Proactive System Sentinel](https://github.com/SadeepSachintha/Proactive-System-Sentinel)
 - **Domain:** `MLOps & AI Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Proactive-System-Sentinel](https://github.com/SadeepSachintha/Proactive-System-Sentinel)
 
@@ -222,7 +223,23 @@ Engineered a lightweight system automation daemon that monitors real-time CPU, R
 
 ## 📁 Streaming & Financial Systems
 
-### 05. [Nexus Stream — Real-Time Financial Fraud Detection Engine](https://github.com/SadeepSachintha/Nexus-Stream)
+### 01. [BourseIQ — CSE Quantitative Market Intelligence Terminal](https://github.com/SadeepSachintha/BourseIQ)
+- **Domain:** `Streaming & Financial Systems`
+- **GitHub Repository:** [https://github.com/SadeepSachintha/BourseIQ](https://github.com/SadeepSachintha/BourseIQ)
+- **Live Demo:** [https://bourseiq.pages.dev](https://bourseiq.pages.dev) (Flagship product of [SS Labz](https://ss-labz.pages.dev))
+
+#### ⚠️ Problem Statement
+Retail and institutional analysts tracking the ~288 listed equities on the Colombo Stock Exchange (CSE) lack accessible, institutional-grade quantitative screening, walk-forward ML forecasting, and portfolio optimization tools that properly account for Sri Lankan market microstructure—specifically thin counter liquidity, statutory 2.24% round-trip CSE transaction fees (1.12% per leg), and 15% final dividend withholding tax—without incurring expensive recurring cloud hosting or proprietary terminal fees.
+
+#### 💡 Architectural Solution
+Architected a decoupled **Serverless Batch + Static-Edge** quantitative intelligence platform operating at **$0/month**. A daily GitHub Actions cron ingests live CSE market feeds (`tradeSummary`, `aspiData`, and 20 GICS sectors) alongside 1-year historical OHLCV data into Bronze Parquet files and DuckDB, executes `dbt-core` dimensional marts with enforced YAML data contracts and Kolmogorov-Smirnov (KS) drift surveillance, and exports precomputed static JSON snapshots to Cloudflare Pages for sub-second React 19 + TradingView Lightweight Charts v5 execution. Integrates purged expanding-window isotonic-calibrated LightGBM directional classifiers, 1,000-path 30-day Geometric Brownian Motion (GBM) Monte Carlo cones with tiered `FULL_QUANT` vs. `QUOTE_ONLY` liquidity safeguards, and statutory fee-/tax-aware engines for **Dividend Capture** (15% WHT + 2.24% round-trip fees), **Markowitz / CAPM Portfolio Optimization** (3,500-portfolio Monte Carlo Efficient Frontier over 252D liquid covariance), and **Walk-Forward Strategy Backtesting**. Complete with ASPI Market Regime & Sri Lanka Fear Index gauges, Net Foreign Flow tracking, Corporate Disclosure Event Studies (±5d Cumulative Abnormal Returns), 1-click PDF research tear-sheets, PWA offline support, automated daily Telegram market briefs, and a BourseIQ MCP server.
+
+#### 🛠️ Tech Stack & Protocols
+`Python` `DuckDB` `dbt-core` `LightGBM` `SciPy` `React 19` `TypeScript` `Tailwind CSS` `TradingView Lightweight Charts` `GitHub Actions` `Cloudflare Pages` `MCP`
+
+---
+
+### 06. [Nexus Stream — Real-Time Financial Fraud Detection Engine](https://github.com/SadeepSachintha/Nexus-Stream)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Nexus-Stream](https://github.com/SadeepSachintha/Nexus-Stream)
 
@@ -237,7 +254,7 @@ Engineered an enterprise event-driven streaming platform for real-time fraud sco
 
 ---
 
-### 06. [Delta Trade — High-Frequency Crypto Arbitrage Engine](https://github.com/SadeepSachintha/Delta-Trade)
+### 07. [Delta Trade — High-Frequency Crypto Arbitrage Engine](https://github.com/SadeepSachintha/Delta-Trade)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Delta-Trade](https://github.com/SadeepSachintha/Delta-Trade)
 
@@ -252,7 +269,7 @@ Developed a low-latency algorithmic crypto arbitrage and market surveillance eng
 
 ---
 
-### 12. [FinancePulse — Automated Financial Intelligence Platform](https://github.com/SadeepSachintha/Finance-Pulse)
+### 13. [FinancePulse — Automated Financial Intelligence Platform](https://github.com/SadeepSachintha/Finance-Pulse)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Finance-Pulse](https://github.com/SadeepSachintha/Finance-Pulse)
 
@@ -267,7 +284,7 @@ Architected an automated financial intelligence SaaS platform. Automates invoice
 
 ---
 
-### 23. [CSE Investment Advisor](https://github.com/SadeepSachintha/CSE-Investment-Advisor)
+### 24. [CSE Investment Advisor](https://github.com/SadeepSachintha/CSE-Investment-Advisor)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/CSE-Investment-Advisor](https://github.com/SadeepSachintha/CSE-Investment-Advisor)
 
@@ -282,7 +299,7 @@ Built a client-side Single Page Application (SPA) offering simulated portfolio t
 
 ---
 
-### 26. [Real-Time Analytics System for SL Market](https://github.com/SadeepSachintha/Real-Time-Analytics-System)
+### 27. [Real-Time Analytics System for SL Market](https://github.com/SadeepSachintha/Real-Time-Analytics-System)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Real-Time-Analytics-System](https://github.com/SadeepSachintha/Real-Time-Analytics-System)
 
@@ -297,7 +314,7 @@ Implemented a high-performance streaming analytics pipeline. Utilizes Apache Kaf
 
 ---
 
-### 28. [CSE-Predictor 1.0](https://github.com/SadeepSachintha/CSE-Predictor-1.0)
+### 29. [CSE-Predictor 1.0](https://github.com/SadeepSachintha/CSE-Predictor-1.0)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/CSE-Predictor-1.0](https://github.com/SadeepSachintha/CSE-Predictor-1.0)
 
@@ -312,7 +329,7 @@ Developed a hybrid stock market prediction engine. Combines a Long Short-Term Me
 
 ---
 
-### 29. [Real-Time Dividend Tracker](https://github.com/SadeepSachintha/Dividend-Tracker)
+### 30. [Real-Time Dividend Tracker](https://github.com/SadeepSachintha/Dividend-Tracker)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Dividend-Tracker](https://github.com/SadeepSachintha/Dividend-Tracker)
 
@@ -327,7 +344,7 @@ Engineered an automated producer-consumer scraping and alerting system. Periodic
 
 ---
 
-### 31. [Crypto Data Engineering Pipeline](https://github.com/SadeepSachintha/crypto-etl-project)
+### 32. [Crypto Data Engineering Pipeline](https://github.com/SadeepSachintha/crypto-etl-project)
 - **Domain:** `Streaming & Financial Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/crypto-etl-project](https://github.com/SadeepSachintha/crypto-etl-project)
 
@@ -344,7 +361,7 @@ Built an automated ETL pipeline extracting market feeds from CoinGecko API. Flat
 
 ## 📁 Cybersecurity, Telemetry & Developer Tools
 
-### 07. [BGP-Shield — Cyber Threat Intelligence & BGP Sentinel](https://github.com/SadeepSachintha/BGP-Shield)
+### 08. [BGP-Shield — Cyber Threat Intelligence & BGP Sentinel](https://github.com/SadeepSachintha/BGP-Shield)
 - **Domain:** `Cybersecurity, Telemetry & Developer Tools`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/BGP-Shield](https://github.com/SadeepSachintha/BGP-Shield)
 
@@ -359,7 +376,7 @@ Built an infrastructure-grade network observability and active threat defense se
 
 ---
 
-### 08. [AuditCortex — Autonomous Agentic Code Reviewer & PR Security Auditor](https://github.com/SadeepSachintha/AuditCortex)
+### 09. [AuditCortex — Autonomous Agentic Code Reviewer & PR Security Auditor](https://github.com/SadeepSachintha/AuditCortex)
 - **Domain:** `Cybersecurity, Telemetry & Developer Tools`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/AuditCortex](https://github.com/SadeepSachintha/AuditCortex)
 
@@ -374,7 +391,7 @@ Architected an autonomous developer tools SaaS executing a 6-pass multi-agent re
 
 ---
 
-### 09. [GridFlow — Smart Grid & Renewable Energy Yield Forecaster](https://github.com/SadeepSachintha/Grid-Flow)
+### 10. [GridFlow — Smart Grid & Renewable Energy Yield Forecaster](https://github.com/SadeepSachintha/Grid-Flow)
 - **Domain:** `Cybersecurity, Telemetry & Developer Tools`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Grid-Flow](https://github.com/SadeepSachintha/Grid-Flow)
 
@@ -389,7 +406,7 @@ Engineered an industrial SCADA digital twin microgrid optimization platform for 
 
 ---
 
-### 13. [ThermalPulse — Smart Cold Chain & IoT Sensor Telemetry Engine](https://github.com/SadeepSachintha/Thermal-Pulse)
+### 14. [ThermalPulse — Smart Cold Chain & IoT Sensor Telemetry Engine](https://github.com/SadeepSachintha/Thermal-Pulse)
 - **Domain:** `Cybersecurity, Telemetry & Developer Tools`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Thermal-Pulse](https://github.com/SadeepSachintha/Thermal-Pulse)
 
@@ -406,7 +423,7 @@ Engineered a biopharma IoT cold chain monitoring engine. Ingests high-frequency 
 
 ## 📁 Logistics & Enterprise Systems
 
-### 11. [Courier Radar — Live Fleet & Delivery Tracker](https://github.com/SadeepSachintha/Courier-Radar)
+### 12. [Courier Radar — Live Fleet & Delivery Tracker](https://github.com/SadeepSachintha/Courier-Radar)
 - **Domain:** `Logistics & Enterprise Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Courier-Radar](https://github.com/SadeepSachintha/Courier-Radar)
 
@@ -421,7 +438,7 @@ Engineered a high-throughput spatial fleet tracking architecture. Ingests raw GP
 
 ---
 
-### 14. [Aura MCMS — Standalone Turnkey Clinical & EMR Solution](https://github.com/SadeepSachintha/Medical-Center-Management-System)
+### 15. [Aura MCMS — Standalone Turnkey Clinical & EMR Solution](https://github.com/SadeepSachintha/Medical-Center-Management-System)
 - **Domain:** `Logistics & Enterprise Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Medical-Center-Management-System](https://github.com/SadeepSachintha/Medical-Center-Management-System)
 
@@ -436,7 +453,7 @@ Built a standalone turnkey clinical management and EMR system designed for 100% 
 
 ---
 
-### 16. [StockSense AI — Predictive Demand Forecasting & Inventory SaaS](https://github.com/SadeepSachintha/StockSense-AI)
+### 17. [StockSense AI — Predictive Demand Forecasting & Inventory SaaS](https://github.com/SadeepSachintha/StockSense-AI)
 - **Domain:** `Logistics & Enterprise Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/StockSense-AI](https://github.com/SadeepSachintha/StockSense-AI)
 
@@ -451,7 +468,7 @@ Built a multi-tenant predictive inventory SaaS. Features a partitioned Timescale
 
 ---
 
-### 17. [Sync Retail — "Air-Gap Friendly" Offline-First POS & Cloud Sync](https://github.com/SadeepSachintha/Sync-Retail)
+### 18. [Sync Retail — "Air-Gap Friendly" Offline-First POS & Cloud Sync](https://github.com/SadeepSachintha/Sync-Retail)
 - **Domain:** `Logistics & Enterprise Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Sync-Retail](https://github.com/SadeepSachintha/Sync-Retail)
 
@@ -466,7 +483,7 @@ Architected an air-gap friendly offline-first POS and cloud aggregation system. 
 
 ---
 
-### 18. [EasyQ — Multi-Tenant Real-Time Queue & Booking SaaS](https://github.com/SadeepSachintha/EasyQ)
+### 19. [EasyQ — Multi-Tenant Real-Time Queue & Booking SaaS](https://github.com/SadeepSachintha/EasyQ)
 - **Domain:** `Logistics & Enterprise Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/EasyQ](https://github.com/SadeepSachintha/EasyQ)
 
@@ -481,7 +498,7 @@ Designed a multi-tenant real-time queue orchestration and appointment booking Sa
 
 ---
 
-### 19. [Institute Management System (IMS)](https://github.com/SadeepSachintha/Institute-Management-System)
+### 20. [Institute Management System (IMS)](https://github.com/SadeepSachintha/Institute-Management-System)
 - **Domain:** `Logistics & Enterprise Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Institute-Management-System](https://github.com/SadeepSachintha/Institute-Management-System)
 
@@ -496,7 +513,7 @@ Created an enterprise cloud platform and native desktop administrative terminal 
 
 ---
 
-### 30. [HMS 2.0 — Hotel Management System](https://github.com/SadeepSachintha/HMS)
+### 31. [HMS 2.0 — Hotel Management System](https://github.com/SadeepSachintha/HMS)
 - **Domain:** `Logistics & Enterprise Systems`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/HMS](https://github.com/SadeepSachintha/HMS)
 
@@ -513,7 +530,7 @@ Built an enterprise hotel management platform. Implements atomic real-time room 
 
 ## 📁 Real-Time Trackers & Automation Bots
 
-### 21. [Ceylon Gold Rate — Live Price Tracker](https://github.com/SadeepSachintha/Ceylon-Gold-Rate)
+### 22. [Ceylon Gold Rate — Live Price Tracker](https://github.com/SadeepSachintha/Ceylon-Gold-Rate)
 - **Domain:** `Real-Time Trackers & Automation Bots`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Ceylon-Gold-Rate](https://github.com/SadeepSachintha/Ceylon-Gold-Rate)
 
@@ -528,7 +545,7 @@ Built a lightweight, high-availability web tracking application. Built a server-
 
 ---
 
-### 22. [FlyRates — Telegram Exchange Rate Bot](https://github.com/SadeepSachintha/FlyRates)
+### 23. [FlyRates — Telegram Exchange Rate Bot](https://github.com/SadeepSachintha/FlyRates)
 - **Domain:** `Real-Time Trackers & Automation Bots`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/FlyRates](https://github.com/SadeepSachintha/FlyRates)
 
@@ -543,7 +560,7 @@ Built a 100% key-less, resilient foreign exchange intelligence bot and companion
 
 ---
 
-### 27. [Sri Lankan Open Data ETL (DataOps)](https://github.com/SadeepSachintha/SL-Open-Data-Pipeline)
+### 28. [Sri Lankan Open Data ETL (DataOps)](https://github.com/SadeepSachintha/SL-Open-Data-Pipeline)
 - **Domain:** `Real-Time Trackers & Automation Bots`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/SL-Open-Data-Pipeline](https://github.com/SadeepSachintha/SL-Open-Data-Pipeline)
 
@@ -558,7 +575,7 @@ Designed an enterprise DataOps Lakehouse architecture following the Medallion pa
 
 ---
 
-### 32. [SL Government Exam Tracker Bot](https://github.com/SadeepSachintha/Government-Exam-Tracker)
+### 33. [SL Government Exam Tracker Bot](https://github.com/SadeepSachintha/Government-Exam-Tracker)
 - **Domain:** `Real-Time Trackers & Automation Bots`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Government-Exam-Tracker](https://github.com/SadeepSachintha/Government-Exam-Tracker)
 
@@ -573,7 +590,7 @@ Built an automated web scraping daemon and Telegram notification bot. Regularly 
 
 ---
 
-### 33. [BIT Announcement Tracker](https://github.com/SadeepSachintha/BIT-Announcement-Tracker)
+### 34. [BIT Announcement Tracker](https://github.com/SadeepSachintha/BIT-Announcement-Tracker)
 - **Domain:** `Real-Time Trackers & Automation Bots`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/BIT-Announcement-Tracker](https://github.com/SadeepSachintha/BIT-Announcement-Tracker)
 
@@ -590,7 +607,7 @@ Designed a multi-source web scraping aggregation bot. Ingests announcement feeds
 
 ## 📁 Consumer, Web & Mobile Platforms
 
-### 15. [Guest Pulse — Localized AI Reputation Hub](https://github.com/SadeepSachintha/Guest-Pulse)
+### 16. [Guest Pulse — Localized AI Reputation Hub](https://github.com/SadeepSachintha/Guest-Pulse)
 - **Domain:** `Consumer, Web & Mobile Platforms`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Guest-Pulse](https://github.com/SadeepSachintha/Guest-Pulse)
 
@@ -605,7 +622,7 @@ Developed a localized reputation intelligence platform. Aggregates guest reviews
 
 ---
 
-### 36. [Salon Colombia Pvt Ltd](https://github.com/SadeepSachintha/Salon-Colombia)
+### 37. [Salon Colombia Pvt Ltd](https://github.com/SadeepSachintha/Salon-Colombia)
 - **Domain:** `Consumer, Web & Mobile Platforms`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Salon-Colombia](https://github.com/SadeepSachintha/Salon-Colombia)
 
@@ -620,7 +637,7 @@ Engineered a client-side web platform themed in luxury gold and charcoal. Employ
 
 ---
 
-### 37. [Zeylan — Premium DTF T-Shirt Customizer](https://github.com/SadeepSachintha/Zeylan)
+### 38. [Zeylan — Premium DTF T-Shirt Customizer](https://github.com/SadeepSachintha/Zeylan)
 - **Domain:** `Consumer, Web & Mobile Platforms`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Zeylan](https://github.com/SadeepSachintha/Zeylan)
 
@@ -635,7 +652,7 @@ Built an interactive web application for Direct to Film (DTF) apparel printing. 
 
 ---
 
-### 38. [LankaTransit Hub — Sri Lankan Train & Bus Schedules](https://github.com/SadeepSachintha/Sri-Lankan-Transportation-Hub)
+### 39. [LankaTransit Hub — Sri Lankan Train & Bus Schedules](https://github.com/SadeepSachintha/Sri-Lankan-Transportation-Hub)
 - **Domain:** `Consumer, Web & Mobile Platforms`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Sri-Lankan-Transportation-Hub](https://github.com/SadeepSachintha/Sri-Lankan-Transportation-Hub)
 
@@ -650,7 +667,7 @@ Engineered a comprehensive, high-performance transit portal and dashboard. Integ
 
 ---
 
-### 39. [SS Labz — Custom Software & Web Agency](https://github.com/SadeepSachintha/SS-Labz)
+### 40. [SS Labz — Custom Software & Web Agency](https://github.com/SadeepSachintha/SS-Labz)
 - **Domain:** `Consumer, Web & Mobile Platforms`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/SS-Labz](https://github.com/SadeepSachintha/SS-Labz)
 
@@ -665,7 +682,7 @@ Designed and developed the flagship agency website for SS Labz. Built with a sle
 
 ---
 
-### 40. [Ceylon Tourism (Web & Native Mobile App)](https://github.com/SadeepSachintha/Ceylon-Tourism)
+### 41. [Ceylon Tourism (Web & Native Mobile App)](https://github.com/SadeepSachintha/Ceylon-Tourism)
 - **Domain:** `Consumer, Web & Mobile Platforms`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/Ceylon-Tourism](https://github.com/SadeepSachintha/Ceylon-Tourism)
 
@@ -680,7 +697,7 @@ Developed a travel platform featuring a responsive web application and companion
 
 ---
 
-### 41. [AuraHR — SaaS Portal, PWA & Native Mobile App](https://github.com/SadeepSachintha/AuraHR)
+### 42. [AuraHR — SaaS Portal, PWA & Native Mobile App](https://github.com/SadeepSachintha/AuraHR)
 - **Domain:** `Consumer, Web & Mobile Platforms`
 - **GitHub Repository:** [https://github.com/SadeepSachintha/AuraHR](https://github.com/SadeepSachintha/AuraHR)
 
