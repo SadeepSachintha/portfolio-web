@@ -70,11 +70,18 @@ I am actively seeking a funded PhD position for the 2027 cycle to further my res
 - **MSc Data Science** - Kingston University London
 - **BSc Information Technology** - University of Colombo School of Computing (UCSC)
 
+## 🔒 Security & Hardening
+This static portfolio is hardened for GitHub Pages hosting (`sadeepsachintha.github.io/portfolio-web`):
+- **Strict Content Security Policy (`<meta>`):** Enforces `default-src 'self'`, `script-src 'self'`, `style-src` restricted to `'self'`, Google Fonts, and cdnjs (zero `'unsafe-inline'` or `'unsafe-eval'`), `object-src 'none'`, `frame-src 'none'`, `base-uri 'self'`, and `form-action 'self'`.
+- **Browser Security Metadata:** Configures `referrer="strict-origin-when-cross-origin"` and `X-Content-Type-Options: nosniff`.
+- **CDN Integrity & Privacy:** Font Awesome 6.4.0 is pinned with a SHA-512 Subresource Integrity (`integrity`) hash, `crossorigin="anonymous"`, and `referrerpolicy="no-referrer"`; Google Fonts uses `referrerpolicy="no-referrer"`.
+- **DOM & Link Hardening:** Eliminated `innerHTML` and inline JS/HTML styles in favor of safe DOM APIs and CSS utility classes, and enforced `rel="noopener noreferrer"` across 100% of external and `target="_blank"` links (63/63).
+
 ## 📬 Contact
 - **LinkedIn:** [linkedin.com/in/sadeepsachintha](https://www.linkedin.com/in/sadeepsachintha)
 - **Email:** sadeepsachintha98@gmail.com
 - **GitHub:** [@SadeepSachintha](https://github.com/SadeepSachintha)
 
 ---
-*Last Updated: July 29, 2026*
+*Last Updated: December 8, 2026*
 *Created with ❤️ by Sadeep Sachintha*

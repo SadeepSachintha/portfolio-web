@@ -10,27 +10,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Mobile Menu Toggle (Basic implementation)
+    // Mobile Menu Toggle
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
-    
-    if (hamburger) {
+
+    if (hamburger && navLinks) {
         hamburger.addEventListener('click', () => {
-            // A simple toggle, in a full implementation we'd add CSS classes to show/hide
-            if (navLinks.style.display === 'flex') {
-                navLinks.style.display = 'none';
-            } else {
-                navLinks.style.display = 'flex';
-                navLinks.style.flexDirection = 'column';
-                navLinks.style.position = 'absolute';
-                navLinks.style.top = '80px';
-                navLinks.style.left = '0';
-                navLinks.style.width = '100%';
-                navLinks.style.background = 'var(--glass-bg)';
-                navLinks.style.backdropFilter = 'blur(12px)';
-                navLinks.style.padding = '2rem 0';
-                navLinks.style.alignItems = 'center';
-            }
+            navLinks.classList.toggle('mobile-open');
         });
     }
 
@@ -83,11 +69,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 techTags.some(tag => tag.includes(searchQuery));
 
             if (matchesCategory && matchesSearch) {
-                card.classList.remove('hide');
-                
-                // Stagger delay dynamically based only on visible cards (max 0.2s stagger)
-                const delay = (visibleIndex % 3) * 0.1;
-                card.style.transitionDelay = `${delay}s`;
+                card.classList.remove('hide', 'stagger-0', 'stagger-1', 'stagger-2');
+                card.classList.add(`stagger-${visibleIndex % 3}`);
                 visibleIndex++;
 
                 // Ensure card is active/visible if already scrolled past
@@ -95,8 +78,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     card.classList.add('active');
                 }, 50);
             } else {
+                card.classList.remove('stagger-0', 'stagger-1', 'stagger-2');
                 card.classList.add('hide');
-                card.style.transitionDelay = '0s';
             }
         });
     }
@@ -125,19 +108,27 @@ document.addEventListener('DOMContentLoaded', () => {
     // Form submission handling (prevent default for demo)
     const contactForm = document.querySelector('.contact-form');
     if (contactForm) {
+        let resetTimer = null;
+        const btn = contactForm.querySelector('button[type="submit"]');
+        const originalNodes = btn ? Array.from(btn.childNodes).map(node => node.cloneNode(true)) : [];
+
         contactForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            const btn = contactForm.querySelector('button');
-            const originalText = btn.innerHTML;
-            btn.innerHTML = 'Message Sent! <i class="fas fa-check"></i>';
-            btn.style.background = '#00f3ff';
-            btn.style.color = '#050810';
-            
-            setTimeout(() => {
+            if (!btn) return;
+            if (resetTimer) {
+                clearTimeout(resetTimer);
+            }
+
+            const checkIcon = document.createElement('i');
+            checkIcon.className = 'fas fa-check';
+            btn.replaceChildren(document.createTextNode('Message Sent! '), checkIcon);
+            btn.classList.add('btn-sent');
+
+            resetTimer = setTimeout(() => {
                 contactForm.reset();
-                btn.innerHTML = originalText;
-                btn.style.background = '';
-                btn.style.color = '';
+                btn.replaceChildren(...originalNodes.map(node => node.cloneNode(true)));
+                btn.classList.remove('btn-sent');
+                resetTimer = null;
             }, 3000);
         });
     }
